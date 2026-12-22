@@ -1,0 +1,9 @@
+# PRAGs stores instructions and durable project memory, not secrets or dumps.
+*.env
+*.pem
+*.key
+secrets/
+private/
+node_modules/
+__pycache__/
+.DS_Store
